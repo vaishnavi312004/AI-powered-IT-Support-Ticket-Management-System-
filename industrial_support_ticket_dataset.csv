@@ -1,0 +1,605 @@
+<<<<<<< HEAD,,,,
+text,category,sub_category,sentiment,priority
+System slowness due to high CPU usage,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,System slowness due to high CPU usage,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Battery not charging and draining fast,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,USB drive not recognized by computer,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,IP address conflict preventing internet access,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+DNS error while accessing internal websites,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+Internet speed is very slow since morning,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Network shared drive missing after restart,Network & Connectivity,Internet speed is very slow since morning,negative,high
+IP address conflict preventing internet access,Network & Connectivity,Firewall blocking required business application,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Firewall blocking required business application,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,Firewall blocking required business application,negative,high
+New employee system access not provisioned,HR & Administration,Unable to access learning management system,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Employee profile details not updating,neutral,medium
+Payroll portal crashing during login,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Unable to access learning management system,HR & Administration,Unable to access learning management system,neutral,medium
+Request for temporary access to HR documents,HR & Administration,HR portal permission denied error,neutral,medium
+Attendance system not recording punch in,HR & Administration,Onboarding laptop not yet configured,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Request for temporary access to HR documents,neutral,medium
+HR portal permission denied error,HR & Administration,New employee system access not provisioned,neutral,medium
+Employee profile details not updating,HR & Administration,Payroll portal crashing during login,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Forgot Windows login password,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Excel macro stopped working after update,neutral,medium
+Software license expired message displayed,Software & Productivity,Software license expired message displayed,neutral,medium
+System stuck during Windows update,Software & Productivity,System stuck during Windows update,neutral,medium
+Excel macro stopped working after update,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Internal website not opening in Chrome,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+Admin rights required to install software,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Unable to open encrypted document,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Unapproved software installed on laptop,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Unable to upload large video files,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Batch job failing in production environment,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Legacy application not working on new OS,negative,high
+API integration failing between services,Specialized Technical Support,Batch job failing in production environment,negative,high
+Unable to upload large video files,Specialized Technical Support,API integration failing between services,negative,high
+Legacy application not working on new OS,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Production database connection unstable,Specialized Technical Support,Unable to access Salesforce CRM,negative,high
+Server performance degraded under load,Specialized Technical Support,API integration failing between services,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Unable to upload large video files,negative,high
+Batch job failing in production environment,Specialized Technical Support,SQL query timing out during report generation,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Battery not charging and draining fast,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Internet speed is very slow since morning,Network & Connectivity,DNS error while accessing internal websites,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,Firewall blocking required business application,negative,high
+Network shared drive missing after restart,Network & Connectivity,Internet speed is very slow since morning,negative,high
+IP address conflict preventing internet access,Network & Connectivity,DNS error while accessing internal websites,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Firewall blocking required business application,Network & Connectivity,IP address conflict preventing internet access,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+New employee system access not provisioned,HR & Administration,Employee profile details not updating,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Unable to access learning management system,neutral,medium
+Payroll portal crashing during login,HR & Administration,Attendance system not recording punch in,neutral,medium
+Unable to access learning management system,HR & Administration,New employee system access not provisioned,neutral,medium
+Request for temporary access to HR documents,HR & Administration,Unable to access learning management system,neutral,medium
+Attendance system not recording punch in,HR & Administration,New employee system access not provisioned,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Attendance system not recording punch in,neutral,medium
+HR portal permission denied error,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Employee profile details not updating,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Forgot Windows login password,Software & Productivity,System stuck during Windows update,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Admin rights required to install software,neutral,medium
+Software license expired message displayed,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+System stuck during Windows update,Software & Productivity,System stuck during Windows update,neutral,medium
+Excel macro stopped working after update,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Internal website not opening in Chrome,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Software license expired message displayed,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Excel macro stopped working after update,neutral,medium
+Admin rights required to install software,Software & Productivity,Software license expired message displayed,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Unapproved software installed on laptop,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Unable to open encrypted document,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Audit logs required for compliance review,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Server performance degraded under load,negative,high
+API integration failing between services,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Unable to upload large video files,Specialized Technical Support,Unable to access Salesforce CRM,negative,high
+Legacy application not working on new OS,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Production database connection unstable,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Server performance degraded under load,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Production database connection unstable,negative,high
+Batch job failing in production environment,Specialized Technical Support,Batch job failing in production environment,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,USB drive not recognized by computer,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,System slowness due to high CPU usage,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,Firewall blocking required business application,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Network shared drive missing after restart,negative,high
+Internet speed is very slow since morning,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+Network shared drive missing after restart,Network & Connectivity,IP address conflict preventing internet access,negative,high
+IP address conflict preventing internet access,Network & Connectivity,DNS error while accessing internal websites,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Firewall blocking required business application,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+New employee system access not provisioned,HR & Administration,Employee profile details not updating,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Payroll portal crashing during login,neutral,medium
+Payroll portal crashing during login,HR & Administration,Employee profile details not updating,neutral,medium
+Unable to access learning management system,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Request for temporary access to HR documents,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Attendance system not recording punch in,HR & Administration,Employee profile details not updating,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Onboarding laptop not yet configured,neutral,medium
+HR portal permission denied error,HR & Administration,Unable to access learning management system,neutral,medium
+Employee profile details not updating,HR & Administration,Payroll portal crashing during login,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Attendance system not recording punch in,neutral,medium
+Forgot Windows login password,Software & Productivity,Software license expired message displayed,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+Software license expired message displayed,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+System stuck during Windows update,Software & Productivity,Forgot Windows login password,neutral,medium
+Excel macro stopped working after update,Software & Productivity,Admin rights required to install software,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Forgot Windows login password,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+Admin rights required to install software,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Unapproved software installed on laptop,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Audit logs required for compliance review,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Server performance degraded under load,negative,high
+API integration failing between services,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Unable to upload large video files,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Legacy application not working on new OS,Specialized Technical Support,Unable to upload large video files,negative,high
+Production database connection unstable,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Server performance degraded under load,Specialized Technical Support,Batch job failing in production environment,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Production database connection unstable,negative,high
+Batch job failing in production environment,Specialized Technical Support,API integration failing between services,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Network shared drive missing after restart,negative,high
+Internet speed is very slow since morning,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Network shared drive missing after restart,Network & Connectivity,Firewall blocking required business application,negative,high
+IP address conflict preventing internet access,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Firewall blocking required business application,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+New employee system access not provisioned,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,New employee system access not provisioned,neutral,medium
+Payroll portal crashing during login,HR & Administration,Unable to access learning management system,neutral,medium
+Unable to access learning management system,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Request for temporary access to HR documents,HR & Administration,New employee system access not provisioned,neutral,medium
+Attendance system not recording punch in,HR & Administration,Attendance system not recording punch in,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+HR portal permission denied error,HR & Administration,Employee profile details not updating,neutral,medium
+Employee profile details not updating,HR & Administration,Unable to access learning management system,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Forgot Windows login password,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,System stuck during Windows update,neutral,medium
+Software license expired message displayed,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+System stuck during Windows update,Software & Productivity,Software license expired message displayed,neutral,medium
+Excel macro stopped working after update,Software & Productivity,Admin rights required to install software,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Admin rights required to install software,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,System stuck during Windows update,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Admin rights required to install software,Software & Productivity,Internal website not opening in Chrome,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Unable to open encrypted document,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Unable to access Salesforce CRM,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Production database connection unstable,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Legacy application not working on new OS,negative,high
+API integration failing between services,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Unable to upload large video files,Specialized Technical Support,API integration failing between services,negative,high
+Legacy application not working on new OS,Specialized Technical Support,API integration failing between services,negative,high
+Production database connection unstable,Specialized Technical Support,API integration failing between services,negative,high
+Server performance degraded under load,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Server performance degraded under load,negative,high
+Batch job failing in production environment,Specialized Technical Support,Audit logs required for compliance review,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Battery not charging and draining fast,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,System slowness due to high CPU usage,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,Firewall blocking required business application,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+Internet speed is very slow since morning,Network & Connectivity,Internet speed is very slow since morning,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,DNS error while accessing internal websites,negative,high
+Network shared drive missing after restart,Network & Connectivity,IP address conflict preventing internet access,negative,high
+IP address conflict preventing internet access,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Firewall blocking required business application,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,IP address conflict preventing internet access,negative,high
+New employee system access not provisioned,HR & Administration,New employee system access not provisioned,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Payroll portal crashing during login,neutral,medium
+Payroll portal crashing during login,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Unable to access learning management system,HR & Administration,New employee system access not provisioned,neutral,medium
+Request for temporary access to HR documents,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Attendance system not recording punch in,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Access card not syncing with employee ID,HR & Administration,HR portal permission denied error,neutral,medium
+HR portal permission denied error,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Employee profile details not updating,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Employee profile details not updating,neutral,medium
+Forgot Windows login password,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Software license expired message displayed,neutral,medium
+Software license expired message displayed,Software & Productivity,System stuck during Windows update,neutral,medium
+System stuck during Windows update,Software & Productivity,Excel macro stopped working after update,neutral,medium
+Excel macro stopped working after update,Software & Productivity,System stuck during Windows update,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Forgot Windows login password,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,Admin rights required to install software,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Forgot Windows login password,neutral,medium
+Admin rights required to install software,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Multi factor authentication device lost,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Audit logs required for compliance review,negative,high
+SQL query timing out during report generation,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Batch job failing in production environment,negative,high
+API integration failing between services,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Unable to upload large video files,Specialized Technical Support,API integration failing between services,negative,high
+Legacy application not working on new OS,Specialized Technical Support,Production database connection unstable,negative,high
+Production database connection unstable,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Server performance degraded under load,Specialized Technical Support,Batch job failing in production environment,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,API integration failing between services,negative,high
+Batch job failing in production environment,Specialized Technical Support,Batch job failing in production environment,negative,high
+=======,,,,
+text,category,sub_category,sentiment,priority
+System slowness due to high CPU usage,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,System slowness due to high CPU usage,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Battery not charging and draining fast,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,USB drive not recognized by computer,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,IP address conflict preventing internet access,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+DNS error while accessing internal websites,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+Internet speed is very slow since morning,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Network shared drive missing after restart,Network & Connectivity,Internet speed is very slow since morning,negative,high
+IP address conflict preventing internet access,Network & Connectivity,Firewall blocking required business application,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Firewall blocking required business application,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,Firewall blocking required business application,negative,high
+New employee system access not provisioned,HR & Administration,Unable to access learning management system,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Employee profile details not updating,neutral,medium
+Payroll portal crashing during login,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Unable to access learning management system,HR & Administration,Unable to access learning management system,neutral,medium
+Request for temporary access to HR documents,HR & Administration,HR portal permission denied error,neutral,medium
+Attendance system not recording punch in,HR & Administration,Onboarding laptop not yet configured,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Request for temporary access to HR documents,neutral,medium
+HR portal permission denied error,HR & Administration,New employee system access not provisioned,neutral,medium
+Employee profile details not updating,HR & Administration,Payroll portal crashing during login,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Forgot Windows login password,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Excel macro stopped working after update,neutral,medium
+Software license expired message displayed,Software & Productivity,Software license expired message displayed,neutral,medium
+System stuck during Windows update,Software & Productivity,System stuck during Windows update,neutral,medium
+Excel macro stopped working after update,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Internal website not opening in Chrome,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+Admin rights required to install software,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Unable to open encrypted document,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Unapproved software installed on laptop,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Unable to upload large video files,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Batch job failing in production environment,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Legacy application not working on new OS,negative,high
+API integration failing between services,Specialized Technical Support,Batch job failing in production environment,negative,high
+Unable to upload large video files,Specialized Technical Support,API integration failing between services,negative,high
+Legacy application not working on new OS,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Production database connection unstable,Specialized Technical Support,Unable to access Salesforce CRM,negative,high
+Server performance degraded under load,Specialized Technical Support,API integration failing between services,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Unable to upload large video files,negative,high
+Batch job failing in production environment,Specialized Technical Support,SQL query timing out during report generation,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Battery not charging and draining fast,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Internet speed is very slow since morning,Network & Connectivity,DNS error while accessing internal websites,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,Firewall blocking required business application,negative,high
+Network shared drive missing after restart,Network & Connectivity,Internet speed is very slow since morning,negative,high
+IP address conflict preventing internet access,Network & Connectivity,DNS error while accessing internal websites,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Firewall blocking required business application,Network & Connectivity,IP address conflict preventing internet access,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+New employee system access not provisioned,HR & Administration,Employee profile details not updating,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Unable to access learning management system,neutral,medium
+Payroll portal crashing during login,HR & Administration,Attendance system not recording punch in,neutral,medium
+Unable to access learning management system,HR & Administration,New employee system access not provisioned,neutral,medium
+Request for temporary access to HR documents,HR & Administration,Unable to access learning management system,neutral,medium
+Attendance system not recording punch in,HR & Administration,New employee system access not provisioned,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Attendance system not recording punch in,neutral,medium
+HR portal permission denied error,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Employee profile details not updating,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Forgot Windows login password,Software & Productivity,System stuck during Windows update,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Admin rights required to install software,neutral,medium
+Software license expired message displayed,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+System stuck during Windows update,Software & Productivity,System stuck during Windows update,neutral,medium
+Excel macro stopped working after update,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Internal website not opening in Chrome,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Software license expired message displayed,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Excel macro stopped working after update,neutral,medium
+Admin rights required to install software,Software & Productivity,Software license expired message displayed,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Unapproved software installed on laptop,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Unable to open encrypted document,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Audit logs required for compliance review,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Server performance degraded under load,negative,high
+API integration failing between services,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Unable to upload large video files,Specialized Technical Support,Unable to access Salesforce CRM,negative,high
+Legacy application not working on new OS,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Production database connection unstable,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Server performance degraded under load,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Production database connection unstable,negative,high
+Batch job failing in production environment,Specialized Technical Support,Batch job failing in production environment,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,USB drive not recognized by computer,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,System slowness due to high CPU usage,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,Firewall blocking required business application,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Network shared drive missing after restart,negative,high
+Internet speed is very slow since morning,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+Network shared drive missing after restart,Network & Connectivity,IP address conflict preventing internet access,negative,high
+IP address conflict preventing internet access,Network & Connectivity,DNS error while accessing internal websites,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Firewall blocking required business application,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,VoIP calls dropping during client discussions,negative,high
+New employee system access not provisioned,HR & Administration,Employee profile details not updating,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Payroll portal crashing during login,neutral,medium
+Payroll portal crashing during login,HR & Administration,Employee profile details not updating,neutral,medium
+Unable to access learning management system,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Request for temporary access to HR documents,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Attendance system not recording punch in,HR & Administration,Employee profile details not updating,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Onboarding laptop not yet configured,neutral,medium
+HR portal permission denied error,HR & Administration,Unable to access learning management system,neutral,medium
+Employee profile details not updating,HR & Administration,Payroll portal crashing during login,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Attendance system not recording punch in,neutral,medium
+Forgot Windows login password,Software & Productivity,Software license expired message displayed,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+Software license expired message displayed,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+System stuck during Windows update,Software & Productivity,Forgot Windows login password,neutral,medium
+Excel macro stopped working after update,Software & Productivity,Admin rights required to install software,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Forgot Windows login password,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Outlook emails not syncing on mobile,neutral,medium
+Admin rights required to install software,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Unapproved software installed on laptop,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Audit logs required for compliance review,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Server performance degraded under load,negative,high
+API integration failing between services,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Unable to upload large video files,Specialized Technical Support,Audit logs required for compliance review,negative,high
+Legacy application not working on new OS,Specialized Technical Support,Unable to upload large video files,negative,high
+Production database connection unstable,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Server performance degraded under load,Specialized Technical Support,Batch job failing in production environment,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Production database connection unstable,negative,high
+Batch job failing in production environment,Specialized Technical Support,API integration failing between services,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Printer paper jam error occurring frequently,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Network shared drive missing after restart,negative,high
+Internet speed is very slow since morning,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Network shared drive missing after restart,Network & Connectivity,Firewall blocking required business application,negative,high
+IP address conflict preventing internet access,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Bluetooth headset not pairing with laptop,negative,high
+Firewall blocking required business application,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+New employee system access not provisioned,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,New employee system access not provisioned,neutral,medium
+Payroll portal crashing during login,HR & Administration,Unable to access learning management system,neutral,medium
+Unable to access learning management system,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+Request for temporary access to HR documents,HR & Administration,New employee system access not provisioned,neutral,medium
+Attendance system not recording punch in,HR & Administration,Attendance system not recording punch in,neutral,medium
+Access card not syncing with employee ID,HR & Administration,Need to disable system access for resigned employee,neutral,medium
+HR portal permission denied error,HR & Administration,Employee profile details not updating,neutral,medium
+Employee profile details not updating,HR & Administration,Unable to access learning management system,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Forgot Windows login password,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,System stuck during Windows update,neutral,medium
+Software license expired message displayed,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+System stuck during Windows update,Software & Productivity,Software license expired message displayed,neutral,medium
+Excel macro stopped working after update,Software & Productivity,Admin rights required to install software,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Admin rights required to install software,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,System stuck during Windows update,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Admin rights required to install software,Software & Productivity,Internal website not opening in Chrome,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Accidentally deleted important files,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Unable to open encrypted document,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Company laptop lost while travelling,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Unable to access Salesforce CRM,negative,high
+SQL query timing out during report generation,Specialized Technical Support,Production database connection unstable,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Legacy application not working on new OS,negative,high
+API integration failing between services,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Unable to upload large video files,Specialized Technical Support,API integration failing between services,negative,high
+Legacy application not working on new OS,Specialized Technical Support,API integration failing between services,negative,high
+Production database connection unstable,Specialized Technical Support,API integration failing between services,negative,high
+Server performance degraded under load,Specialized Technical Support,Internal tool not syncing with ERP,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,Server performance degraded under load,negative,high
+Batch job failing in production environment,Specialized Technical Support,Audit logs required for compliance review,negative,high
+System slowness due to high CPU usage,Hardware & Device Issues,Monitor screen flickering intermittently,negative,medium
+Laptop showing blue screen error after update,Hardware & Device Issues,Battery not charging and draining fast,negative,medium
+Battery not charging and draining fast,Hardware & Device Issues,Office printer showing offline status,negative,medium
+Laptop overheating and shutting down automatically,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Office printer showing offline status,Hardware & Device Issues,Laptop overheating and shutting down automatically,negative,medium
+Printer paper jam error occurring frequently,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+Monitor screen flickering intermittently,Hardware & Device Issues,Keyboard and mouse not detected by system,negative,medium
+Keyboard and mouse not detected by system,Hardware & Device Issues,Docking station not connecting external monitors,negative,medium
+Docking station not connecting external monitors,Hardware & Device Issues,Laptop showing blue screen error after update,negative,medium
+USB drive not recognized by computer,Hardware & Device Issues,System slowness due to high CPU usage,negative,medium
+WiFi disconnects frequently during meetings,Network & Connectivity,Firewall blocking required business application,negative,high
+Unable to connect to company VPN from home,Network & Connectivity,WiFi disconnects frequently during meetings,negative,high
+DNS error while accessing internal websites,Network & Connectivity,Unable to connect to company VPN from home,negative,high
+Internet speed is very slow since morning,Network & Connectivity,Internet speed is very slow since morning,negative,high
+VoIP calls dropping during client discussions,Network & Connectivity,DNS error while accessing internal websites,negative,high
+Network shared drive missing after restart,Network & Connectivity,IP address conflict preventing internet access,negative,high
+IP address conflict preventing internet access,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Unable to login to captive WiFi portal,Network & Connectivity,Unable to login to captive WiFi portal,negative,high
+Firewall blocking required business application,Network & Connectivity,Internet speed is very slow since morning,negative,high
+Bluetooth headset not pairing with laptop,Network & Connectivity,IP address conflict preventing internet access,negative,high
+New employee system access not provisioned,HR & Administration,New employee system access not provisioned,neutral,medium
+Need to disable system access for resigned employee,HR & Administration,Payroll portal crashing during login,neutral,medium
+Payroll portal crashing during login,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Unable to access learning management system,HR & Administration,New employee system access not provisioned,neutral,medium
+Request for temporary access to HR documents,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Attendance system not recording punch in,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Access card not syncing with employee ID,HR & Administration,HR portal permission denied error,neutral,medium
+HR portal permission denied error,HR & Administration,Request for temporary access to HR documents,neutral,medium
+Employee profile details not updating,HR & Administration,Access card not syncing with employee ID,neutral,medium
+Onboarding laptop not yet configured,HR & Administration,Employee profile details not updating,neutral,medium
+Forgot Windows login password,Software & Productivity,OneDrive files not syncing correctly,neutral,medium
+Outlook emails not syncing on mobile,Software & Productivity,Software license expired message displayed,neutral,medium
+Software license expired message displayed,Software & Productivity,System stuck during Windows update,neutral,medium
+System stuck during Windows update,Software & Productivity,Excel macro stopped working after update,neutral,medium
+Excel macro stopped working after update,Software & Productivity,System stuck during Windows update,neutral,medium
+Camera not working in Teams meeting,Software & Productivity,Forgot Windows login password,neutral,medium
+Internal website not opening in Chrome,Software & Productivity,Admin rights required to install software,neutral,medium
+OneDrive files not syncing correctly,Software & Productivity,Sent emails missing from mailbox,neutral,medium
+Sent emails missing from mailbox,Software & Productivity,Forgot Windows login password,neutral,medium
+Admin rights required to install software,Software & Productivity,Camera not working in Teams meeting,neutral,medium
+Suspicious phishing email received,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Antivirus detected malware on system,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Multi factor authentication device lost,Cybersecurity & Data Safety,Password compromised notification received,negative,high
+Accidentally deleted important files,Cybersecurity & Data Safety,Security alert triggered on login,negative,high
+Unapproved software installed on laptop,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Unable to open encrypted document,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Company laptop lost while travelling,Cybersecurity & Data Safety,Multi factor authentication device lost,negative,high
+Security alert triggered on login,Cybersecurity & Data Safety,Suspicious phishing email received,negative,high
+Unauthorized login attempt detected,Cybersecurity & Data Safety,Unauthorized login attempt detected,negative,high
+Password compromised notification received,Cybersecurity & Data Safety,Antivirus detected malware on system,negative,high
+Unable to access Salesforce CRM,Specialized Technical Support,Audit logs required for compliance review,negative,high
+SQL query timing out during report generation,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Audit logs required for compliance review,Specialized Technical Support,Batch job failing in production environment,negative,high
+API integration failing between services,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Unable to upload large video files,Specialized Technical Support,API integration failing between services,negative,high
+Legacy application not working on new OS,Specialized Technical Support,Production database connection unstable,negative,high
+Production database connection unstable,Specialized Technical Support,SQL query timing out during report generation,negative,high
+Server performance degraded under load,Specialized Technical Support,Batch job failing in production environment,negative,high
+Internal tool not syncing with ERP,Specialized Technical Support,API integration failing between services,negative,high
+Batch job failing in production environment,Specialized Technical Support,Batch job failing in production environment,negative,high
+>>>>>>> 72b9ef3b52e84ab12683c39c08bad92ea2e0c987,,,,

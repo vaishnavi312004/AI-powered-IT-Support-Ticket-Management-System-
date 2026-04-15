@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+venv*/
+backend/venv/
+backend/venv313/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Frontend build/cache
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/.vite/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Notebook checkpoints
+.ipynb_checkpoints/

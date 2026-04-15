@@ -1,0 +1,601 @@
+:root {
+  /* Background Colors */
+  --bg-start: #fff7ed;     /* Warm orange tint */
+  --bg-end:   #ecfeff;     /* Cool blue tint */
+
+  /* Surface & Text */
+  --panel:    #ffffffdd;   /* Glassmorphism panel */
+  --text:     #0f172a;     /* Primary text */
+  --muted:    #475569;     /* Secondary text */
+  --line:     #e2e8f0;     /* Borders & dividers */
+
+  /* Brand Colors */
+  --primary:  #ea580c;     /* Primary orange */
+  --primary-2:#0ea5e9;     /* Primary blue accent */
+
+  /* Priority Colors */
+  --high:     #dc2626;     /* High priority red */
+  --medium:   #ea580c;     /* Medium priority orange */
+  --low:      #16a34a;     /* Low priority green */
+}
+
+[data-theme="dark"] {
+  /* Dark Mode Background */
+  --bg-start: #020617;
+  --bg-end:   #020617;
+
+  /* Dark Mode Surfaces */
+  --panel:    #0f172a;
+  --text:     #e5e7eb;
+  --muted:    #94a3b8;
+  --line:     #1e293b;
+
+  /* Dark Mode Brand */
+  --primary:  #fb923c;
+  --primary-2:#38bdf8;
+
+  /* Dark Mode Priority */
+  --high:     #ef4444;
+  --medium:   #fb923c;
+  --low:      #22c55e;
+}
+
+/* ==========================================================================
+   BASE STYLES
+   ========================================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  background:
+    radial-gradient(circle at 10% 20%, #ffedd5 0%, transparent 40%),
+    radial-gradient(circle at 90% 30%, #cffafe 0%, transparent 35%),
+    linear-gradient(130deg, var(--bg-start) 0%, var(--bg-end) 100%);
+}
+
+/* ==========================================================================
+   TYPOGRAPHY
+   ========================================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.025em;
+}
+
+h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 1.875rem); }
+h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); }
+h4 { font-size: 1.125rem; }
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+a {
+  color: var(--primary-2);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   FORM ELEMENTS
+   ========================================================================== */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  font-size: 0.95rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  padding: 0.75rem 1rem;
+  transition: all 0.2s ease;
+  background: var(--panel);
+  color: var(--text);
+}
+
+button {
+  cursor: pointer;
+  background: linear-gradient(120deg, var(--primary) 0%, #f97316 100%);
+  color: white;
+  border: none;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(234, 88, 12, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.1);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background: #020617;
+  color: var(--text);
+  border-color: var(--line);
+}
+
+/* ==========================================================================
+   LAYOUT COMPONENTS
+   ========================================================================== */
+
+.auth-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  width: min(430px, 100%);
+  padding: 2rem;
+  border-radius: 24px;
+  background: var(--panel);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 
+    0 20px 35px rgba(15, 23, 42, 0.15),
+    0 1px 0 rgba(255, 255, 255, 0.1) inset;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+/* ==========================================================================
+   SIDEBAR NAVIGATION
+   ========================================================================== */
+
+.side-nav {
+  padding: 0.75rem 0.5rem; /* Minimal padding */
+  background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem; /* ZERO GAP */
+}
+
+.side-nav nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem; /* ZERO GAP */
+}
+
+.side-nav a {
+  color: #cbd5e1;
+  padding: 0.625rem 1rem; /* Perfect size */
+  margin: 0 -0.5rem 0.125rem -0.5rem; /* Negative margins = NO SPACE */
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.side-nav a:hover,
+.side-nav a.active {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  margin: 0 -0.5rem 0.125rem -0.5rem; /* Same positioning */
+}
+
+.side-dropdown-toggle {
+  padding: 0.5rem 0.75rem; /* Consistent with nav items */
+  border: 1px solid #334155;
+  margin: 0.125rem 0;
+}
+
+.side-subnav {
+  display: none;
+  gap: 0.125rem; /* Tight subnav */
+  margin-top: 0.25rem;
+  margin-left: 1.25rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid #475569;
+}
+
+.side-subnav.open {
+  display: grid;
+}
+
+.side-subnav a {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  padding: 0.375rem 0.5rem; /* Very compact */
+  margin: 0;
+}
+
+.side-nav .ghost {
+  margin-top: auto;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #334155;
+  color: #64748b;
+  margin-top: 1rem; /* Only space from bottom */
+}
+
+/* ==========================================================================
+   MAIN CONTENT
+   ========================================================================== */
+
+main {
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.5rem;
+  overflow-y: auto;
+}
+
+/* ==========================================================================
+   PANELS & CARDS
+   ========================================================================== */
+
+.panel,
+.ticket-card,
+.chart-panel,
+.chatbot-panel {
+  background: var(--panel);
+  border-radius: 20px;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  box-shadow: 
+    0 6px 18px rgba(0, 0, 0, 0.08),
+    0 1px 0 rgba(255, 255, 255, 0.1) inset;
+  backdrop-filter: blur(10px);
+}
+
+.ticket-card {
+  display: grid;
+  gap: 1rem;
+}
+
+/* ==========================================================================
+   UTILITY CLASSES
+   ========================================================================== */
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.gap {
+  gap: 0.75rem;
+}
+
+.gap\\:sm { gap: 0.5rem; }
+.gap\\:lg { gap: 1rem; }
+
+.grid {
+  display: grid;
+}
+
+.grid.two {
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  color: var(--muted);
+}
+
+.stack {
+  display: grid;
+  gap: 1.25rem;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   PRIORITY PILLS
+   ========================================================================== */
+
+.pill {
+  border-radius: 9999px;
+  padding: 0.375rem 0.875rem;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.pill.high {
+  background: linear-gradient(135deg, var(--high), #b91c1c);
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.3);
+}
+
+.pill.medium {
+  background: linear-gradient(135deg, var(--medium), #c2410c);
+  box-shadow: 0 2px 8px rgba(234, 88, 12, 0.3);
+}
+
+.pill.low {
+  background: linear-gradient(135deg, var(--low), #15803d);
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.3);
+}
+
+/* ==========================================================================
+   METRICS & CHARTS
+   ========================================================================== */
+
+.metrics-row {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.chart-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ==========================================================================
+   TABLES
+   ========================================================================== */
+
+.table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.table-wrap-y {
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  padding: 1rem 0.75rem;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  font-size: 0.8rem;
+}
+
+tr:hover {
+  background: rgba(234, 88, 12, 0.05);
+}
+
+/* ==========================================================================
+   ANIMATIONS
+   ========================================================================== */
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+  
+  .side-nav {
+    border-right: none;
+    border-bottom: 1px solid #334155;
+    flex-direction: row;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+  
+  .side-nav nav {
+    flex-direction: row;
+    gap: 0.25rem;
+  }
+  
+  main {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid.two {
+    grid-template-columns: 1fr;
+  }
+  
+  .metrics-row {
+    flex-direction: column;
+  }
+  
+  .auth-card {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  
+  main {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .panel,
+  .ticket-card,
+  .chart-panel,
+  .chatbot-panel {
+    padding: 1rem;
+  }
+}
+
+
+
+
+
+
+/* -------------------------------
+   Floating Support AI Chatbot
+-------------------------------- */
+
+.chatbot-fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  background: #2563eb;
+  color: white;
+  font-size: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+}
+
+.chatbot-popup {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 360px;
+  height: 480px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+.chatbot-header {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.support-ai-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.support-ai-messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #f9fafb;
+}
+
+.msg {
+  max-width: 75%;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.msg.bot {
+  background: #e5e7eb;
+  align-self: flex-start;
+}
+
+.msg.user {
+  background: #2563eb;
+  color: white;
+  align-self: flex-end;
+}
+
+.support-ai-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.support-ai-input input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  outline: none;
+  font-size: 14px;
+}
+
+.support-ai-input button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 0 16px;
+  cursor: pointer;
+  font-size: 16px;
+}
