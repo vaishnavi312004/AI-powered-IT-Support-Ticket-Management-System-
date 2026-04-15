@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Support Ticket Management System
 
 Enterprise-grade full-stack IT support platform with AI-assisted categorization, sentiment-aware prioritization, strict backend workflow controls, and role-based dashboards.
@@ -121,3 +122,6 @@ Currently patched automatically:
 - GET /api/v1/admin/users
 - GET /api/v1/admin/analytics
 - POST /api/v1/chatbot/ticket
+=======
+# AI-powered-IT-Support-Ticket-Management-System-
+>>>>>>> 5a9f7fa8a00a4de01319164deb308db88f2a2c23
